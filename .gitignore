@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.log
+venv/
+.venv/
+
+# Secrets: never commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.json
